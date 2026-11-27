@@ -36,8 +36,8 @@ export default function Contact() {
 
   return (
     <div className="max-w-xl">
-      <div className="sticky top-0 z-20 -mx-6 mb-4 w-[calc(100vw)] bg-slate-950/75 px-6 py-5 backdrop-blur md:-mx-12 md:px-12 lg:sr-only lg:relative lg:top-auto lg:mx-auto lg:w-full lg:px-0 lg:py-0 lg:opacity-0">
-        <h2 className="text-sm font-bold uppercase tracking-widest text-slate-200 lg:sr-only">Contact</h2>
+      <div className="sticky top-0 z-20 -mx-6 mb-4 w-[calc(100vw)] bg-slate-950/75 px-6 py-5 backdrop-blur md:-mx-12 md:px-12 lg:static lg:z-auto lg:mx-0 lg:mb-8 lg:w-auto lg:bg-transparent lg:px-0 lg:py-0 lg:backdrop-blur-none">
+        <h2 className="text-base font-bold uppercase tracking-widest text-slate-200 sm:text-lg">Contact</h2>
       </div>
       <div className="mb-8">
         <h3 className="text-2xl font-medium text-slate-200">Get In Touch</h3>

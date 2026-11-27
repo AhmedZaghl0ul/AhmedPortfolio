@@ -3,7 +3,7 @@ import { Badge } from "@/components/ui/badge";
 export default function Experience() {
   const experiences = [
     {
-      date: "Nov 2025 — Present",
+      date: "Nov 2025 — June 2026",
       title: "Internship - Machine Learning Specialist",
       company: "Digital Egypt Pioneers (DEPI)",
       link: "https://depi.gov.eg/content/home",
@@ -68,9 +68,9 @@ export default function Experience() {
 
   return (
     <>
-      <div className="sticky top-0 z-20 -mx-6 mb-4 w-[calc(100vw)] bg-slate-950/75 px-6 py-5 backdrop-blur md:-mx-12 md:px-12 lg:sr-only lg:relative lg:top-auto lg:mx-auto lg:w-full lg:px-0 lg:py-0 lg:opacity-0">
-        <h2 className="text-sm font-bold uppercase tracking-widest text-slate-200 lg:sr-only">
-          Experience
+      <div className="sticky top-0 z-20 -mx-6 mb-4 w-[calc(100vw)] bg-slate-950/75 px-6 py-5 backdrop-blur md:-mx-12 md:px-12 lg:static lg:z-auto lg:mx-0 lg:mb-8 lg:w-auto lg:bg-transparent lg:px-0 lg:py-0 lg:backdrop-blur-none">
+        <h2 className="text-base font-bold uppercase tracking-widest text-slate-200 sm:text-lg">
+          Internships &amp; Training
         </h2>
       </div>
       <div>
