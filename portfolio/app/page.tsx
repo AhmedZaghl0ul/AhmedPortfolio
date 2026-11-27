@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Nav from "@/components/nav";
 import About from "@/components/about";
+import WorkExperience from "@/components/work-experience";
 import Experience from "@/components/experience";
 import Projects from "@/components/projects";
 import Contact from "@/components/contact";
@@ -14,7 +15,13 @@ export default function Home() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ["about", "experience", "projects", "contact"];
+      const sections = [
+        "about",
+        "work-experience",
+        "internships-and-training",
+        "projects",
+        "contact",
+      ];
       const scrollPosition = window.scrollY + 100;
 
       for (const section of sections) {
@@ -133,9 +140,16 @@ export default function Home() {
               <About />
             </section>
             <section
-              id="experience"
+              id="work-experience"
               className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
               aria-label="Work experience"
+            >
+              <WorkExperience />
+            </section>
+            <section
+              id="internships-and-training"
+              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+              aria-label="Internships & Training"
             >
               <Experience />
             </section>

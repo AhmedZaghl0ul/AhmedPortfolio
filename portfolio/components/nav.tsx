@@ -10,6 +10,7 @@ export default function Nav({ activeSection }: NavProps) {
   const navItems = [
     {
       name: "About",
+      mobileName: "About",
       href: "#about",
       icon: (
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5">
@@ -19,8 +20,20 @@ export default function Nav({ activeSection }: NavProps) {
       ),
     },
     {
-      name: "Experience",
-      href: "#experience",
+      name: "Work Experience",
+      mobileName: "Work",
+      href: "#work-experience",
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5">
+          <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+          <path d="M6 12v5c3 3 9 3 12 0v-5" />
+        </svg>
+      ),
+    },
+    {
+      name: "Internships & Training",
+      mobileName: "Internships",
+      href: "#internships-and-training",
       icon: (
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5">
           <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
@@ -30,6 +43,7 @@ export default function Nav({ activeSection }: NavProps) {
     },
     {
       name: "Projects",
+      mobileName: "Projects",
       href: "#projects",
       icon: (
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5">
@@ -41,6 +55,7 @@ export default function Nav({ activeSection }: NavProps) {
     },
     {
       name: "Contact",
+      mobileName: "Contact",
       href: "#contact",
       icon: (
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5">
@@ -103,7 +118,7 @@ export default function Nav({ activeSection }: NavProps) {
                 >
                   {item.icon}
                   <span className="text-[10px] font-semibold uppercase tracking-wider">
-                    {item.name}
+                    {item.mobileName}
                   </span>
                 </a>
               </li>
