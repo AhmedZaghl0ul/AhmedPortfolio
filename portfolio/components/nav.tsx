@@ -70,13 +70,13 @@ export default function Nav({ activeSection }: NavProps) {
     <>
       {/* ── Desktop sidebar nav ── */}
       <nav className="nav hidden lg:block" aria-label="In-page jump links">
-        <ul className="mt-6 w-max">
+        <ul className="mt-5 w-max">
           {navItems.map((item) => {
             const isActive = activeSection === item.href.substring(1)
             return (
               <li key={item.name}>
                 <a
-                  className={cn("group flex items-center py-1.5", isActive ? "active" : "")}
+                  className={cn("group flex items-center py-1", isActive ? "active" : "")}
                   href={item.href}
                 >
                   <span

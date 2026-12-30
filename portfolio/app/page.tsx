@@ -11,7 +11,7 @@ import Contact from "@/components/contact";
 import MouseFollower from "@/components/mouse-follower";
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1NOmGol4pyIqAQMTgpK7716Dw8H-AbfYz/view?usp=sharing";
+  "https://drive.google.com/file/d/1TBffMGpo_NIX13Z9WWXtrgp2HXu-3Wjs/view?usp=sharing";
 const EMAIL_ADDRESS = "a7m.zaghl0ul@gmail.com";
 
 export default function Home() {
@@ -60,7 +60,7 @@ export default function Home() {
       <MouseFollower />
       <div className="mx-auto min-h-screen max-w-screen-xl px-6 py-12 font-sans md:px-12 md:py-20 lg:px-24 lg:py-0">
         <div className="lg:flex lg:justify-between lg:gap-4">
-          <header className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-1/2 lg:flex-col lg:justify-between lg:overflow-y-auto lg:py-10 xl:py-16">
+          <header className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-1/2 lg:flex-col lg:justify-between lg:overflow-y-auto lg:py-8 xl:py-14 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
             <div>
               <div className="mb-4">
                 <Image
@@ -145,7 +145,7 @@ export default function Home() {
             </div>
 
             <ul
-              className="ml-1 mt-5 flex items-center"
+              className="ml-1 mt-4 flex items-center"
               aria-label="Social media"
             >
               <li className="mr-5 text-xs">
