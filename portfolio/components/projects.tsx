@@ -66,7 +66,7 @@ export default function Projects() {
       title: "Food-101 Classification",
       description:
         "A deep learning image classification model trained on the Food-101 dataset to recognize 101 food categories using transfer learning with fine-tuned convolutional neural networks.",
-      image: "/food.jfif",
+      image: "/food.jpg",
       link: "https://github.com/AhmedZaghl0ul/Machine-Learning/blob/main/Food_101_(Classification).ipynb",
       tags: [
         "Python",

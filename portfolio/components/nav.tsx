@@ -42,18 +42,6 @@ export default function Nav({ activeSection }: NavProps) {
       ),
     },
     {
-      name: "Skills",
-      mobileName: "Skills",
-      href: "#skills",
-      icon: (
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5" aria-hidden="true">
-          <path d="M12 2L2 7l10 5 10-5-10-5z" />
-          <path d="M2 17l10 5 10-5" />
-          <path d="M2 12l10 5 10-5" />
-        </svg>
-      ),
-    },
-    {
       name: "Projects",
       mobileName: "Projects",
       href: "#projects",
@@ -82,13 +70,13 @@ export default function Nav({ activeSection }: NavProps) {
     <>
       {/* ── Desktop sidebar nav ── */}
       <nav className="nav hidden lg:block" aria-label="In-page jump links">
-        <ul className="mt-10 w-max">
+        <ul className="mt-6 w-max">
           {navItems.map((item) => {
             const isActive = activeSection === item.href.substring(1)
             return (
               <li key={item.name}>
                 <a
-                  className={cn("group flex items-center py-2.5", isActive ? "active" : "")}
+                  className={cn("group flex items-center py-1.5", isActive ? "active" : "")}
                   href={item.href}
                 >
                   <span
@@ -117,7 +105,7 @@ export default function Nav({ activeSection }: NavProps) {
         className="fixed bottom-0 left-0 right-0 z-50 border-t border-slate-800/80 bg-slate-950/90 backdrop-blur-lg lg:hidden"
         aria-label="Mobile navigation"
       >
-        <ul className="mx-auto flex max-w-md items-center justify-around px-1 py-1">
+        <ul className="mx-auto flex max-w-md items-center justify-around px-2 py-1">
           {navItems.map((item) => {
             const isActive = activeSection === item.href.substring(1)
             return (
@@ -125,7 +113,7 @@ export default function Nav({ activeSection }: NavProps) {
                 <a
                   href={item.href}
                   className={cn(
-                    "flex flex-col items-center gap-0.5 rounded-lg px-2 py-2 transition-colors duration-200",
+                    "flex flex-col items-center gap-0.5 rounded-lg px-3 py-2 transition-colors duration-200",
                     isActive
                       ? "text-teal-300"
                       : "text-slate-400 active:text-slate-200",
