@@ -32,25 +32,25 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zaghl0ul.me"),
-  title: "Ahmed Alaa Zaghloul | AI Engineer",
+  title: "Ahmed Alaa | AI Engineer",
   description:
-    "Portfolio of Ahmed Alaa Zaghloul, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
+    "Portfolio of Ahmed Alaa, an AI Engineer and Teaching Assistant specializing in Deep Learning, Computer Vision, and Data Analysis.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Ahmed Alaa Zaghloul | AI Engineer",
+    title: "Ahmed Alaa | AI Engineer",
     description:
-      "Portfolio of Ahmed Alaa Zaghloul, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
+      "Portfolio of Ahmed Alaa, an AI Engineer and Teaching Assistant specializing in Deep Learning, Computer Vision, and Data Analysis.",
     url: "https://zaghl0ul.me",
-    siteName: "Ahmed Alaa Zaghloul Portfolio",
+    siteName: "Ahmed Alaa Portfolio",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ahmed Alaa Zaghloul | AI Engineer",
+    title: "Ahmed Alaa | AI Engineer",
     description:
-      "Portfolio of Ahmed Alaa Zaghloul, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
+      "Portfolio of Ahmed Alaa, an AI Engineer and Teaching Assistant specializing in Deep Learning, Computer Vision, and Data Analysis.",
     creator: "@AhmedAlaa839958",
   },
   icons: {

@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og"
 
-export const alt = "Ahmed Alaa Zaghloul — AI Engineer"
+export const alt = "Ahmed Alaa — AI Engineer"
 export const size = {
   width: 1200,
   height: 630,
@@ -50,14 +50,14 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
           <div
             style={{
-              fontSize: 74,
+              fontSize: 84,
               fontWeight: 700,
               letterSpacing: "-0.03em",
               lineHeight: 1.05,
               color: "#f8fafc",
             }}
           >
-            Ahmed Alaa Zaghloul
+            Ahmed Alaa
           </div>
           <div
             style={{
@@ -66,7 +66,7 @@ export default function OpenGraphImage() {
               color: "#cbd5e1",
             }}
           >
-            AI Engineer · Computer Vision &amp; Deep Learning
+            AI Engineer · Teaching Assistant
           </div>
         </div>
 

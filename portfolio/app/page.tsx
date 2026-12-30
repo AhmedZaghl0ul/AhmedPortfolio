@@ -6,7 +6,6 @@ import Nav from "@/components/nav";
 import About from "@/components/about";
 import WorkExperience from "@/components/work-experience";
 import Experience from "@/components/experience";
-import Skills from "@/components/skills";
 import Projects from "@/components/projects";
 import Contact from "@/components/contact";
 import MouseFollower from "@/components/mouse-follower";
@@ -23,7 +22,6 @@ export default function Home() {
       "about",
       "work-experience",
       "internships-and-training",
-      "skills",
       "projects",
       "contact",
     ];
@@ -62,33 +60,36 @@ export default function Home() {
       <MouseFollower />
       <div className="mx-auto min-h-screen max-w-screen-xl px-6 py-12 font-sans md:px-12 md:py-20 lg:px-24 lg:py-0">
         <div className="lg:flex lg:justify-between lg:gap-4">
-          <header className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-1/2 lg:flex-col lg:justify-between lg:py-20">
+          <header className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-1/2 lg:flex-col lg:justify-between lg:overflow-y-auto lg:py-10 xl:py-16">
             <div>
-              <div className="mb-5">
+              <div className="mb-4">
                 <Image
                   src="/profile.jpg"
-                  alt="Ahmed Alaa Zaghloul"
-                  width={96}
-                  height={96}
+                  alt="Ahmed Alaa"
+                  width={80}
+                  height={80}
                   className="rounded-full object-cover object-top ring-2 ring-slate-700 transition-all duration-300 hover:ring-teal-400"
-                  style={{ width: 96, height: 96 }}
+                  style={{ width: 80, height: 80 }}
                   priority
                 />
               </div>
-              <h1 className="text-4xl font-bold tracking-tight text-slate-100 sm:text-5xl">
-                <a href="/">Ahmed Alaa Zaghloul</a>
+              <h1 className="text-4xl font-bold tracking-tight text-slate-100 xl:text-5xl">
+                <a href="/">Ahmed Alaa</a>
               </h1>
-              <h2 className="mt-3 text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
-                AI Engineer · Computer Vision &amp; Deep Learning
+              <h2 className="mt-2 text-base font-medium tracking-tight text-slate-200 sm:text-lg">
+                AI Engineer · Teaching Assistant
               </h2>
-              <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-400">
+              <p className="mt-2.5 max-w-sm text-sm leading-relaxed text-slate-400">
                 Building reliable, real-world AI systems from raw video and data
                 to production APIs.
               </p>
 
-              <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-300">
+              <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-300">
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-400/25 bg-teal-400/10 px-2.5 py-1 font-medium text-teal-300">
-                  <span className="h-1.5 w-1.5 rounded-full bg-teal-300" aria-hidden="true" />
+                  <span
+                    className="h-1.5 w-1.5 rounded-full bg-teal-300"
+                    aria-hidden="true"
+                  />
                   Open to opportunities
                 </span>
                 <span className="inline-flex items-center gap-1 text-slate-400">
@@ -110,7 +111,7 @@ export default function Home() {
                 </span>
               </div>
 
-              <div className="mt-5 flex flex-wrap items-center gap-3">
+              <div className="mt-4 flex flex-wrap items-center gap-3">
                 <a
                   href={RESUME_URL}
                   target="_blank"
@@ -144,7 +145,7 @@ export default function Home() {
             </div>
 
             <ul
-              className="ml-1 mt-8 flex items-center"
+              className="ml-1 mt-5 flex items-center"
               aria-label="Social media"
             >
               <li className="mr-5 text-xs">
@@ -159,7 +160,7 @@ export default function Home() {
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 16 16"
                     fill="currentColor"
-                    className="h-6 w-6"
+                    className="h-5 w-5"
                     aria-hidden="true"
                   >
                     <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
@@ -178,7 +179,7 @@ export default function Home() {
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 24 24"
                     fill="currentColor"
-                    className="h-6 w-6"
+                    className="h-5 w-5"
                     aria-hidden="true"
                   >
                     <path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"></path>
@@ -218,7 +219,7 @@ export default function Home() {
                     strokeWidth={2}
                     strokeLinecap="round"
                     strokeLinejoin="round"
-                    className="h-6 w-6"
+                    className="h-5 w-5"
                     aria-hidden="true"
                   >
                     <rect width="20" height="16" x="2" y="4" rx="2" />
@@ -251,13 +252,6 @@ export default function Home() {
               <Experience />
             </section>
             <section
-              id="skills"
-              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-32 lg:scroll-mt-24"
-              aria-label="Technical skills"
-            >
-              <Skills />
-            </section>
-            <section
               id="projects"
               className="mb-16 scroll-mt-16 md:mb-24 lg:mb-32 lg:scroll-mt-24"
               aria-label="Selected projects"
@@ -273,7 +267,7 @@ export default function Home() {
             </section>
             <footer className="max-w-md border-t border-slate-800/80 pb-16 pt-8 text-sm text-slate-400 sm:pb-0">
               <p>
-                © {new Date().getFullYear()} Ahmed Alaa Zaghloul. Built with{" "}
+                © {new Date().getFullYear()} Ahmed Alaa. Built with{" "}
                 <a
                   href="https://nextjs.org/"
                   target="_blank"
