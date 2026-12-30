@@ -1,5 +1,5 @@
 import type React from "react"
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import { Sora, DM_Sans, JetBrains_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
@@ -23,26 +23,38 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500"],
 })
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#020617",
+}
+
 export const metadata: Metadata = {
-  title: "Ahmed Alaa | AI Engineer",
-  description: "Portfolio of Ahmed Alaa, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
-  // generator: "v0.app",
+  metadataBase: new URL("https://zaghl0ul.me"),
+  title: "Ahmed Alaa Zaghloul | AI Engineer",
+  description:
+    "Portfolio of Ahmed Alaa Zaghloul, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Ahmed Alaa | AI Engineer",
-    description: "Portfolio of Ahmed Alaa, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
-    url: "https://ahmedalaa.dev",
-    siteName: "Ahmed Alaa Portfolio",
+    title: "Ahmed Alaa Zaghloul | AI Engineer",
+    description:
+      "Portfolio of Ahmed Alaa Zaghloul, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
+    url: "https://zaghl0ul.me",
+    siteName: "Ahmed Alaa Zaghloul Portfolio",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ahmed Alaa | AI Engineer",
-    description: "Portfolio of Ahmed Alaa, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
+    title: "Ahmed Alaa Zaghloul | AI Engineer",
+    description:
+      "Portfolio of Ahmed Alaa Zaghloul, an AI Engineer specializing in Deep Learning, Computer Vision, and Data Analysis.",
     creator: "@AhmedAlaa839958",
   },
   icons: {
-    icon: [
-    ],
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
     apple: "/apple-icon.png",
   },
 }
@@ -54,9 +66,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth" suppressHydrationWarning>
-      <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-      </head>
       <body
         className={`${sora.variable} ${dmSans.variable} ${jetbrainsMono.variable} font-body bg-slate-950 text-slate-200 antialiased selection:bg-teal-300 selection:text-teal-900`}
       >
