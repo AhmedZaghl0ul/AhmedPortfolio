@@ -11,7 +11,7 @@ import Contact from "@/components/contact";
 import MouseFollower from "@/components/mouse-follower";
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1NOmGol4pyIqAQMTgpK7716Dw8H-AbfYz/view?usp=sharing";
+  "https://drive.google.com/file/d/1TBffMGpo_NIX13Z9WWXtrgp2HXu-3Wjs/view?usp=sharing";
 const EMAIL_ADDRESS = "a7m.zaghl0ul@gmail.com";
 
 export default function Home() {
