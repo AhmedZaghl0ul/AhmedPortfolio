@@ -6,23 +6,38 @@ import Nav from "@/components/nav";
 import About from "@/components/about";
 import WorkExperience from "@/components/work-experience";
 import Experience from "@/components/experience";
+import Skills from "@/components/skills";
 import Projects from "@/components/projects";
 import Contact from "@/components/contact";
 import MouseFollower from "@/components/mouse-follower";
+
+const RESUME_URL =
+  "https://drive.google.com/file/d/1NOmGol4pyIqAQMTgpK7716Dw8H-AbfYz/view?usp=sharing";
+const EMAIL_ADDRESS = "a7m.zaghl0ul@gmail.com";
 
 export default function Home() {
   const [activeSection, setActiveSection] = useState("about");
 
   useEffect(() => {
+    const sections = [
+      "about",
+      "work-experience",
+      "internships-and-training",
+      "skills",
+      "projects",
+      "contact",
+    ];
+
     const handleScroll = () => {
-      const sections = [
-        "about",
-        "work-experience",
-        "internships-and-training",
-        "projects",
-        "contact",
-      ];
-      const scrollPosition = window.scrollY + 100;
+      const scrollPosition = window.scrollY + 140;
+      const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 40;
+
+      if (atBottom) {
+        setActiveSection("contact");
+        return;
+      }
 
       for (const section of sections) {
         const element = document.getElementById(section);
@@ -32,49 +47,109 @@ export default function Home() {
           element.offsetTop + element.offsetHeight > scrollPosition
         ) {
           setActiveSection(section);
+          break;
         }
       }
     };
 
     handleScroll();
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-slate-950 text-slate-400 selection:bg-teal-300 selection:text-teal-900">
+    <div className="min-h-screen overflow-x-clip bg-slate-950 text-slate-300 selection:bg-teal-300 selection:text-teal-900">
       <MouseFollower />
       <div className="mx-auto min-h-screen max-w-screen-xl px-6 py-12 font-sans md:px-12 md:py-20 lg:px-24 lg:py-0">
         <div className="lg:flex lg:justify-between lg:gap-4">
-          <header className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-1/2 lg:flex-col lg:justify-between lg:py-24">
+          <header className="lg:sticky lg:top-0 lg:flex lg:max-h-screen lg:w-1/2 lg:flex-col lg:justify-between lg:py-20">
             <div>
-              <div className="mb-6">
+              <div className="mb-5">
                 <Image
                   src="/profile.jpg"
-                  alt="Ahmed Alaa"
-                  width={100}
-                  height={100}
-                  className="rounded-full object-cover object-top ring-2 ring-slate-700 hover:ring-teal-400 transition-all duration-300"
-                  style={{ width: 100, height: 100 }}
+                  alt="Ahmed Alaa Zaghloul"
+                  width={96}
+                  height={96}
+                  className="rounded-full object-cover object-top ring-2 ring-slate-700 transition-all duration-300 hover:ring-teal-400"
+                  style={{ width: 96, height: 96 }}
                   priority
                 />
               </div>
-              <h1 className="text-4xl font-bold tracking-tight text-slate-200 sm:text-5xl">
-                <a href="/">Ahmed Alaa</a>
+              <h1 className="text-4xl font-bold tracking-tight text-slate-100 sm:text-5xl">
+                <a href="/">Ahmed Alaa Zaghloul</a>
               </h1>
               <h2 className="mt-3 text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
-                AI Engineer
+                AI Engineer · Computer Vision &amp; Deep Learning
               </h2>
+              <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-400">
+                Building reliable, real-world AI systems from raw video and data
+                to production APIs.
+              </p>
+
+              <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-300">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-400/25 bg-teal-400/10 px-2.5 py-1 font-medium text-teal-300">
+                  <span className="h-1.5 w-1.5 rounded-full bg-teal-300" aria-hidden="true" />
+                  Open to opportunities
+                </span>
+                <span className="inline-flex items-center gap-1 text-slate-400">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="h-3.5 w-3.5"
+                    aria-hidden="true"
+                  >
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Egypt
+                </span>
+              </div>
+
+              <div className="mt-5 flex flex-wrap items-center gap-3">
+                <a
+                  href={RESUME_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-teal-300 px-3.5 py-2 text-xs font-semibold text-teal-950 transition hover:bg-teal-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-300"
+                >
+                  View Resume
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    className="h-3.5 w-3.5"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
+                      clipRule="evenodd"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="#contact"
+                  className="inline-flex items-center rounded-md border border-slate-700 px-3.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-teal-300/60 hover:text-teal-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-300"
+                >
+                  Get In Touch
+                </a>
+              </div>
 
               <Nav activeSection={activeSection} />
             </div>
+
             <ul
               className="ml-1 mt-8 flex items-center"
               aria-label="Social media"
             >
               <li className="mr-5 text-xs">
                 <a
-                  className="block hover:text-slate-200"
+                  className="block text-slate-400 transition hover:text-teal-300"
                   href="https://github.com/AhmedZaghl0ul"
                   target="_blank"
                   rel="noreferrer"
@@ -93,7 +168,7 @@ export default function Home() {
               </li>
               <li className="mr-5 text-xs">
                 <a
-                  className="block hover:text-slate-200"
+                  className="block text-slate-400 transition hover:text-teal-300"
                   href="https://www.linkedin.com/in/ahmedalaazaghloul/"
                   target="_blank"
                   rel="noreferrer"
@@ -112,62 +187,139 @@ export default function Home() {
               </li>
               <li className="mr-5 text-xs">
                 <a
-                  className="block hover:text-slate-200"
+                  className="block text-slate-400 transition hover:text-teal-300"
                   href="https://x.com/AhmedAlaa839958"
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <span className="sr-only">Twitter</span>
+                  <span className="sr-only">X (Twitter)</span>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 24 24"
                     fill="currentColor"
+                    className="h-5 w-5"
+                    aria-hidden="true"
+                  >
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg>
+                </a>
+              </li>
+              <li className="mr-5 text-xs">
+                <a
+                  className="block text-slate-400 transition hover:text-teal-300"
+                  href={`mailto:${EMAIL_ADDRESS}`}
+                >
+                  <span className="sr-only">Email</span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
                     className="h-6 w-6"
                     aria-hidden="true"
                   >
-                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
                   </svg>
                 </a>
               </li>
             </ul>
           </header>
-          <main id="content" className="pb-20 pt-24 lg:w-1/2 lg:pb-0 lg:py-24">
+          <main id="content" className="pb-20 pt-20 lg:w-1/2 lg:py-20">
             <section
               id="about"
-              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-32 lg:scroll-mt-24"
               aria-label="About me"
             >
               <About />
             </section>
             <section
               id="work-experience"
-              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-32 lg:scroll-mt-24"
               aria-label="Work experience"
             >
               <WorkExperience />
             </section>
             <section
               id="internships-and-training"
-              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-32 lg:scroll-mt-24"
               aria-label="Internships & Training"
             >
               <Experience />
             </section>
             <section
+              id="skills"
+              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-32 lg:scroll-mt-24"
+              aria-label="Technical skills"
+            >
+              <Skills />
+            </section>
+            <section
               id="projects"
-              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-32 lg:scroll-mt-24"
               aria-label="Selected projects"
             >
               <Projects />
             </section>
             <section
               id="contact"
-              className="mb-16 scroll-mt-16 md:mb-24 lg:mb-36 lg:scroll-mt-24"
+              className="mb-16 scroll-mt-16 md:mb-20 lg:mb-24 lg:scroll-mt-24"
               aria-label="Contact me"
             >
               <Contact />
             </section>
-            <footer className="max-w-md pb-16 text-sm text-slate-500 sm:pb-0"></footer>
+            <footer className="max-w-md border-t border-slate-800/80 pb-16 pt-8 text-sm text-slate-400 sm:pb-0">
+              <p>
+                © {new Date().getFullYear()} Ahmed Alaa Zaghloul. Built with{" "}
+                <a
+                  href="https://nextjs.org/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-medium text-slate-300 hover:text-teal-300"
+                >
+                  Next.js
+                </a>{" "}
+                and{" "}
+                <a
+                  href="https://tailwindcss.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-medium text-slate-300 hover:text-teal-300"
+                >
+                  Tailwind CSS
+                </a>
+                .
+              </p>
+              <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+                <a
+                  href={`mailto:${EMAIL_ADDRESS}`}
+                  className="hover:text-teal-300"
+                >
+                  {EMAIL_ADDRESS}
+                </a>
+                <span aria-hidden="true">·</span>
+                <a
+                  href="https://github.com/AhmedZaghl0ul"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-teal-300"
+                >
+                  GitHub
+                </a>
+                <span aria-hidden="true">·</span>
+                <a
+                  href={RESUME_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-teal-300"
+                >
+                  Resume
+                </a>
+              </p>
+            </footer>
           </main>
         </div>
       </div>

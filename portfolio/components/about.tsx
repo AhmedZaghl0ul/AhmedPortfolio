@@ -6,28 +6,34 @@ export default function About() {
           About
         </h2>
       </div>
-      <div>
-        <p className="mb-4">
-          I am an aspiring Artificial Intelligence engineer with a strong
-          passion for building intelligent systems that solve real-world
-          problems. I enjoy working on projects involving{" "}
-          <span className="font-medium text-slate-200">Machine Learning</span>,{" "}
-          <span className="font-medium text-slate-200">Deep Learning</span>,{" "}
-          <span className="font-medium text-slate-200">Computer Vision</span>,
-          and <span className="font-medium text-slate-200">Data Analysis</span>.
-        </p>
-        <p className="mb-4">
-          My current toolkit includes{" "}
-          <span className="font-medium text-slate-200">Python</span>,{" "}
-          <span className="font-medium text-slate-200">TensorFlow</span>,{" "}
-          <span className="font-medium text-slate-200">OpenCV</span>. I&apos;m
-          particularly interested in deploying models that work reliably in
-          real-world conditions — not just in notebooks.
+      <div className="space-y-4 text-slate-300/90 leading-relaxed">
+        <p>
+          I am an{" "}
+          <span className="font-medium text-slate-100">AI Engineer</span>{" "}
+          and Computer Science Teaching Assistant passionate about building
+          intelligent systems that solve real-world problems. My core focus
+          spans{" "}
+          <span className="font-medium text-slate-100">Machine Learning</span>,{" "}
+          <span className="font-medium text-slate-100">Deep Learning</span>,{" "}
+          <span className="font-medium text-slate-100">Computer Vision</span>,
+          and <span className="font-medium text-slate-100">Data Analysis</span>.
         </p>
         <p>
-          When I&apos;m not training models, I&apos;m exploring the latest
-          research in computer vision and looking for open-source projects to
-          contribute to.
+          I work across the full pipeline with{" "}
+          <span className="font-medium text-slate-100">Python</span>,{" "}
+          <span className="font-medium text-slate-100">TensorFlow</span>,{" "}
+          <span className="font-medium text-slate-100">Keras</span>,{" "}
+          <span className="font-medium text-slate-100">OpenCV</span>,{" "}
+          <span className="font-medium text-slate-100">MediaPipe</span>,{" "}
+          <span className="font-medium text-slate-100">scikit-learn</span>, and{" "}
+          <span className="font-medium text-slate-100">FastAPI</span> — focused
+          on deploying models that perform reliably in real-world conditions,
+          not just inside notebooks.
+        </p>
+        <p>
+          When I&apos;m not training models or mentoring students, I explore
+          recent research in computer vision and look for meaningful open-source
+          projects to contribute to.
         </p>
       </div>
     </>
